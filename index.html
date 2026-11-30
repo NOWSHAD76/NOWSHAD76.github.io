@@ -1,414 +1,270 @@
-<!DOCTYPE HTML>
-<!--
-	Hyperspace by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-	<title>NOWSHAD SHAIK</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nowshad Shaik — Principal AI Developer</title>
+  <meta name="description" content="Nowshad Shaik builds production AI systems, including a smart-building platform with shared building context, HVAC fault triage, and configurable workflows.">
+  <meta name="theme-color" content="#112b2a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nowshad Shaik — Principal AI Developer">
+  <meta property="og:description" content="Selected work in smart-building AI, HVAC fault triage, multimodal engineering data, and enterprise automation.">
+  <meta property="og:url" content="https://nowshad76.github.io/">
+  <link rel="canonical" href="https://nowshad76.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/portfolio-mark.svg">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#intro"><span class="monogram" aria-hidden="true">NS</span> Nowshad Shaik</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<body class="is-preload">
+  <main id="main" tabindex="-1">
+    <section class="shell hero" id="intro" aria-labelledby="name">
+      <div class="hero-panel">
+        <div>
+          <p class="label">Principal AI Developer · Singapore</p>
+          <h1 id="name">Nowshad Shaik</h1>
+          <p class="hero-description">I build AI systems that make complex operational data useful, from triaging HVAC faults to automating enterprise workflows.</p>
+          <div class="link-row">
+            <a class="button" href="#work">View selected work <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <p class="label">Currently at PrimusTech</p>
+          <p>I own the AI implementation for a smart-building platform that brings scattered data together for operations teams and their agents.</p>
+        </div>
+      </div>
+    </section>
 
-	<!-- Sidebar -->
-	<section id="sidebar">
-		<div class="inner">
-			<nav>
-				<ul>
-					<li><a href="#intro">About</a></li>
-					<li><a href="#one">Work Experience</a></li>
-					<li><a href="#two">Research</a></li>
-					<li><a href="#three">Projects</a></li>
-					<li><a href="#four">Education</a></li>
-					<li><a href="#five">Get in touch</a></li>
-				</ul>
-			</nav>
-		</div>
-	</section>
+    <section class="shell section" id="work" aria-labelledby="work-title">
+      <span class="jump" id="three" aria-hidden="true"></span>
+      <div class="section-heading">
+        <p class="label">01 / Portfolio</p>
+        <h2 id="work-title">Selected work</h2>
+      </div>
+      <div class="work-grid">
+        <article class="card featured">
+          <div class="featured-copy">
+            <p class="label">PrimusTech / Flagship project</p>
+            <h3>One building context for agents and workflows</h3>
+            <p>Building data is scattered across spreadsheets, engineering drawings, and operational systems. I built the AI components that turn those inputs into a shared building context.</p>
+            <p>Customers can use our specialized agents for building operations or connect their own agents through Model Context Protocol (MCP) and REST APIs. Teams can also build task-specific workflows and schedule prompts to run on a recurring basis.</p>
+            <p>I built a custom knowledge-base builder and retrieval-augmented generation (RAG) pipeline to ground answers in building-specific information.</p>
+          </div>
+          <figure class="schematic platform-flow">
+            <figcaption>How building data becomes usable by agents</figcaption>
+            <ol>
+              <li><strong>Connect the sources</strong><span>CSV, Excel, drawings, and data from REST APIs</span></li>
+              <li><strong>Build shared context</strong><span>Equipment, connections, operational data, and a searchable knowledge base</span></li>
+              <li><strong>Put the context to work</strong><span>Specialized agents, customer agents via MCP or REST, and custom workflows with scheduled prompts</span></li>
+            </ol>
+          </figure>
+        </article>
+        <article class="card">
+          <p class="label">PrimusTech / Building operations</p>
+          <h3>HVAC fault triage with AI agents</h3>
+          <p>Traditional fault detection and diagnostics (FDD) can require building teams to configure and maintain extensive rules. I built an AI agent that uses shared building context to interpret fault signals alongside equipment relationships, live telemetry, and historical sensor data.</p>
+          <p>It’s designed as an alternative to rule-heavy FDD for triage: operators can decide what to investigate first without having to write and maintain a large set of rules for each building.</p>
+        </article>
+        <article class="card drawing-card">
+          <div>
+            <p class="label">PrimusTech / Multimodal AI</p>
+            <h3>Reading engineering drawings with AI</h3>
+            <p>I built a pipeline that zooms into dense air-conditioning and ventilation schematics and reasons across regions to extract equipment, connections, and spatial relationships for the building context.</p>
+            <dl class="metric">
+              <dt>~60–70% to nearly 90%</dt>
+              <dd>Accuracy on the schematic interpretation task, compared with the vision-language model baseline.</dd>
+            </dl>
+          </div>
+          <figure class="schematic">
+            <svg viewBox="0 0 480 294" role="img" aria-labelledby="diagram-title diagram-desc" xmlns="http://www.w3.org/2000/svg">
+              <title id="diagram-title">From an engineering drawing to an equipment graph</title>
+              <desc id="diagram-desc">A synthetic drawing highlights one region for close inspection. Its air handler, splitter, and two vents are then represented as connected nodes.</desc>
+              <defs>
+                <pattern id="diagram-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+                  <path d="M0 16V0H16" fill="none" stroke="#8bc9b6" stroke-opacity=".18"/>
+                </pattern>
+              </defs>
+              <g font-family="monospace" font-size="15" fill="#aff5d8">
+                <text x="12" y="26">01 / DRAWING</text>
+                <text x="274" y="26">02 / RELATIONSHIPS</text>
+              </g>
+              <rect x="12" y="42" width="194" height="227" rx="12" fill="url(#diagram-grid)" stroke="#5b7f75"/>
+              <rect x="274" y="42" width="194" height="227" rx="12" fill="#193c38" stroke="#5b7f75"/>
+              <g fill="none" stroke="#84aa9f" stroke-width="2" stroke-linejoin="round">
+                <path d="M36 81H180V232H36ZM36 128H180M113 81V128M134 128V232M36 200H180"/>
+                <path d="M81 109V153H160V178M100 153V178" stroke="#aff5d8"/>
+                <rect x="63" y="94" width="36" height="15" rx="2" stroke="#aff5d8"/>
+                <path d="M91 178h18m-18 5h18m42-5h18m-18 5h18" stroke="#aff5d8"/>
+                <rect x="55" y="86" width="120" height="109" rx="8" stroke="#aff5d8" stroke-dasharray="5 5"/>
+                <path d="M225 154h30m-8-8 8 8-8 8" stroke="#aff5d8"/>
+                <path d="M371 115v28m0 30v19h-48v15m48-15h48v15" stroke="#aff5d8"/>
+              </g>
+              <g fill="#112b2a" stroke="#84aa9f">
+                <rect x="318" y="85" width="106" height="30" rx="6"/>
+                <rect x="329" y="143" width="84" height="30" rx="6"/>
+                <rect x="287" y="207" width="72" height="30" rx="6"/>
+                <rect x="383" y="207" width="72" height="30" rx="6"/>
+              </g>
+              <g font-family="monospace" font-size="13" text-anchor="middle" fill="#f6fdf9">
+                <text x="371" y="105">Air handler</text>
+                <text x="371" y="163">Splitter</text>
+                <text x="323" y="227">Vent A</text>
+                <text x="419" y="227">Vent B</text>
+              </g>
+            </svg>
+            <figcaption>Illustrative schematic and extracted equipment relationships.</figcaption>
+          </figure>
+        </article>
+        <article class="card">
+          <p class="label">PrimusTech / Agentic workflows</p>
+          <h3>AI agents for contracts and procurement</h3>
+          <p>I built enterprise agents for contract reasoning, quotation generation, and procurement. The workflows combine document retrieval, tool calls, structured outputs, and integrations with enterprise APIs.</p>
+          <p>After rollout, I used offline benchmarks, production telemetry, and customer feedback to identify retrieval errors and unreliable steps.</p>
+        </article>
+        <article class="card">
+          <p class="label">Peakflo / Document AI</p>
+          <h3>Extracting invoice data across layouts</h3>
+          <p>I built a multimodal OCR pipeline for varied invoice layouts through the Google AI Accelerator program, reaching up to <strong>95% accuracy</strong>. I also built a review tool so operations teams could validate and correct model outputs.</p>
+        </article>
+      </div>
+    </section>
 
-	<!-- Wrapper -->
-	<div id="wrapper">
+    <section class="shell section" id="experience" aria-labelledby="experience-title">
+      <span class="jump" id="one" aria-hidden="true"></span>
+      <div class="section-heading">
+        <p class="label">02 / Career</p>
+        <h2 id="experience-title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <article class="role">
+          <div>
+            <p class="label">PrimusTech</p>
+            <h3>Principal AI Developer</h3>
+            <p class="role-meta">Oct 2025–Present · Singapore</p>
+          </div>
+          <ul>
+            <li>Designed and implemented the platform’s AI components as the sole AI developer on a small team, from multimodal data ingestion and retrieval to building-operations agents, HVAC fault triage, and configurable workflows.</li>
+            <li>Established evaluation using offline benchmarks, production telemetry, and customer feedback to improve retrieval quality and workflow reliability.</li>
+            <li>Owned GCP deployment and operating performance for AI services. Worked with enterprise customers from discovery through rollout and resolved integration issues along the way.</li>
+          </ul>
+        </article>
+        <article class="role">
+          <div>
+            <p class="label">UMITech</p>
+            <h3>LLM Engineer</h3>
+            <p class="role-meta">Oct 2024–Oct 2025 · Singapore</p>
+          </div>
+          <ul>
+            <li>Fine-tuned and aligned language models, and adapted multimodal models for real-time audio understanding and expressive speech synthesis.</li>
+            <li>Scaled training with DeepSpeed and optimized serving with vLLM and SGLang. Used MLflow and task-specific benchmarks to compare experiments and guide releases.</li>
+          </ul>
+        </article>
+        <article class="role">
+          <div>
+            <p class="label">Peakflo</p>
+            <h3>AI Product Owner / AI Engineer</h3>
+            <p class="role-meta">2023–Sep 2024 · Singapore<br>Also held a Data Science Intern role</p>
+          </div>
+          <ul>
+            <li>Worked with customers and stakeholders to turn operational requirements into AI features and product roadmap decisions.</li>
+            <li>Built a search assistant that reduced user search time by 30% and a support assistant that reduced time spent by domain experts answering basic questions by up to 25%.</li>
+            <li>Optimized BigQuery pipelines, reducing costs by 40% and improving query performance by 45%.</li>
+          </ul>
+        </article>
+        <article class="role">
+          <div>
+            <p class="label">Wipro</p>
+            <h3>Big Data Engineering</h3>
+            <p class="role-meta">Jul 2019–Dec 2022 · Chennai &amp; Dubai<br>Project Engineer and Sr. Big Data Engineer</p>
+          </div>
+          <ul>
+            <li>Built Kafka and Spark pipelines that processed millions of meter and sensor events for utility infrastructure.</li>
+            <li>Modeled electricity distribution networks with Neo4j and Spark GraphX and built models to predict meter and transformer failures.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
-		<!-- Intro -->
-		<section id="intro" class="wrapper style1 fullscreen fade-up">
-			<div class="inner">
-				<h1>NOWSHAD SHAIK</h1>
-				<p>Interested in solving business problems using Data and AI</p>
-				<ul class="skills">
-					<li>Machine Learning</li>
-					<li>RLHF</li>
-					<li>Deep Learning</li>
-					<li>MLFlow</li>
-					<li>SageMaker</li>
-					<li>Spark</li>
-					<li>Pytorch</li>
-					<li>LLM Finetuning</li>
-					<li>Multimodal LLMs</li>
-					<li>DeepSpeed</li>
-					<li>Vllm</li>
-					<li>SGLang</li>
-				</ul>
-				<ul class="actions">
-					<li><a href="#one" class="button scrolly">Work Experience</a></li>
-					<li><a href="#two" class="button scrolly">Research</a></li>
-					<li><a href="#three" class="button scrolly">Projects</a></li>
-					<li><a href="#four" class="button scrolly">Education</a></li>
-					<li><a href="#five" class="button scrolly">Get in touch</a></li>
-				</ul>
-			</div>
-		</section>
+    <section class="shell section" id="research" aria-labelledby="research-title">
+      <span class="jump" id="two" aria-hidden="true"></span>
+      <div class="section-heading">
+        <p class="label">03 / Public work</p>
+        <h2 id="research-title">Research &amp; open source</h2>
+      </div>
+      <div class="resource-grid">
+        <article class="card">
+          <p class="label">Research / arXiv</p>
+          <h3>Dynamic scheduling from natural language</h3>
+          <p>Research on using retrieval-augmented generation to translate plain-language constraint changes into code for an existing scheduling model.</p>
+          <a href="https://arxiv.org/abs/2405.06697">Read the scheduling paper <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card">
+          <p class="label">Code / GitHub</p>
+          <h3>ConstraintSolverX</h3>
+          <p>A multi-agent system that turns constraint descriptions into executable models and iteratively refines them.</p>
+          <a href="https://github.com/NOWSHAD76/LLM-CSP-Solver">View ConstraintSolverX <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card">
+          <p class="label">Code / GitHub</p>
+          <h3>Proactive Text Moderation</h3>
+          <p>A model that flags potential toxicity while a message is still being written, rather than waiting for the final text.</p>
+          <a href="https://github.com/NOWSHAD76/Proactive-Text-Moderation">View the moderation project <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
 
-		<!-- One -->
-		<section id="one" class="wrapper style2 spotlights">
-			<section>
-				<div class="content">
-					<h1>Work Experience</h1>
-					<div class="inner">
-						<h2>LLM Engineer</h2>
-						<h2>UMITech [Singapore] Oct 2024 - Current</h2>
-						<p>
-							<ul>
-								<li><b> Fine-Tuning & Optimization:</b> Specialized in adapting state-of-the-art LLMs (Llama, Gemma, Qwen, Mistral) for role-playing and industrial use cases, achieving performance benchmarks via architecture experimentation, hyperparameter tuning, and innovative training methods</li>
-								<li><b>Model Alignment:</b> Aligned LLMs with human preferences and task-specific objectives using methods like DPO,SimPO etc along with reinforcement learning methods (SPPO, GRPO etc), improving model safety, coherence, anduser satisfaction.</li>
-								<li><b>Synthetic Data Generation:</b> Automated multi-LLM pipelines for synthetic dataset creation, reducing manuallabeling while ensuring high-quality, task-specific data for training and evaluation.</li>
-								<li><b>MLOps Infrastructure:</b> Built robust MLflow-based systems for experiment tracking, model versioning, anddeployment reproducibility across LLM development cycles.</li>
-								<li><b>Efficient Training & Inference:</b> Accelerated large-scale LLM training with DeepSpeed and optimized inferenceusing VLLM, SGLang, and llama.cpp for cost-effective, scalable deployments.</li>
-								<li><b>RAG Systems:</b> Deployed Retrieval-Augmented Generation solutions with Milvus vector databases and web searchintegration to enhance real-time knowledge access in LLM workflows.</li>
-								<li><b>Cross-Modal Integration & Architecture Design:</b>
-									<ul>
-									<li>
-									Extended text-generation models to support audio generation (e.g., speech synthesis from text) and audioinput processing by integrating custom audio encoders
-									</li>
-									<li>
-									Engineered architecture modifications (e.g., adapter layers, cross-attention mechanisms) to unify diversemodalities (text, image, audio) into cohesive omni-modal systems
-									</li>
-									<li>
-									Designed hybrid models for tasks requiring synchronized multi-modal inputs/outputs, such as audio-visualassistants or interactive storytelling.
-									</li>
-									</ul>
-								</li>
-								<li><b>Model Evaluation & Merging:</b> Assessed LLM performance via OpenCompass benchmarks (creative writing,contextual accuracy, chat) and unified top-performing models into hybrid systems with superior capabilities.</li>
-								<li><b>Intent Classification:</b> Developed custom models to detect user intents and automate task-specific workflows,boosting application efficiency and UX.</li>
-							</ul>
-						</p>
+    <section class="shell section" id="education" aria-labelledby="education-title">
+      <span class="jump" id="four" aria-hidden="true"></span>
+      <div class="section-heading">
+        <p class="label">04 / Education</p>
+        <h2 id="education-title">Education</h2>
+      </div>
+      <div class="education-grid">
+        <article class="card">
+          <p class="label">Singapore Management University</p>
+          <h3>Master of IT in Business (Artificial Intelligence)</h3>
+          <p>Jan 2023–Apr 2024 · 3.78/4 · Dean’s List</p>
+        </article>
+        <article class="card">
+          <p class="label">NIT Jalandhar</p>
+          <h3>B.Tech in Electronics and Communication Engineering</h3>
+          <p>Jun 2015–May 2019</p>
+        </article>
+      </div>
+    </section>
 
-					</div>
-				</div>
-			</section>
-			<section>
-				<div class="content">
-					<div class="inner">
-						<h2>AI Product Owner / AI Engineer</h2>
-						<h2>Peakflo [Singapore] Apr 2024 - Sept 2024</h2>
-						<p>
-						<ul>
-							<li>Led AI product development in Google AI Accelerator program, collaborating with Google team to design and deploy innovative AI solutions aligned with business objectives. 
-							Developed product roadmaps and managed full development lifecycle, ensuring successful implementation.</li>
-							<li>Engineered a layout-agnostic, multi-modal LLM-based OCR solution achieving up to 95% accuracy, significantly improving document processing capabilities.</li>
-							<li>Developed an AI-powered search assistant utilizing natural language processing, reducing user search time by 30% and enhancing product experience. Integrated smart search functionality across invoices, product tours, and help documentation</li>
-							<li>Created a custom Human-In-The-Loop application using Streamlit from scratch, enabling Operations teams to validate and correct LLM model responses, enhancing overall system accuracy and reliability</li>
-							<li>Spearheaded fine-tuning of small language models like Phi-3 for specific tasks, optimizing performance for targeted validations and improving overall system efficiency</li>
-							<li>Managed full AI product development lifecycle, from roadmap creation to successful implementation, ensuring alignment with business objectives and timely delivery of innovative solutions</li>
-						</ul>
-						</p>
+    <section class="shell section" id="contact" aria-labelledby="contact-title">
+      <span class="jump" id="five" aria-hidden="true"></span>
+      <div class="contact-panel">
+        <p class="label">05 / Contact</p>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>I’m happy to talk about roles and projects involving production AI, multimodal systems, or AI for physical infrastructure.</p>
+        <div class="link-row">
+          <a class="button" href="mailto:nowshadbalu@gmail.com">Email me</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/nowshadshaik/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/NOWSHAD76">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-					</div>
-				</div>
-			</section>
-			<section>
-				<div class="content">
-					
-					<div class="inner">
-						<h2>Data Science Intern</h2>
-						<h2>Peakflo [Singapore] Jul 2023 - Apr 2024</h2>
-						<p>
-						<ul>
-							<li>Developed an L1 support Chatbot powered by the PALM 2 LLM and the Retrieval Augmentation
-								Generation (RAG) method. This Chatbot efficiently answered product-related queries,
-								significantly saving founders and domain experts up to 25% of their time spent on
-								addressing basic questions from the sales and engineering teams.</li>
-							<li>Labeled and trained the Document AI OCR model for parsing invoices which reduced the
-								processing time by 40%.</li>
-							<li>Developed a feature to create Accounts Receivables Workflows using LLMs to simplify the
-								client onboarding process and customizing the workflows using the natural language which
-								saves 50% time for the customer onboarding and workflow management activities.</li>
-							<li>Designed and developed an innovative WhatsApp chatbot using OpenAI tools (functions and
-								agents) that empowers users to conveniently access key business information like
-								invoices and purchase orders, improving customer experience and engagement.</li>
-							<li>Developed a Vision model to identify the stamps reliably on the documents for validation 
-								purposes saving 70% of the operations teams effort.</li>
-							<li>Optimized queries saving 40% on big query costs on 45% performance improvement 
-								for data processing.</li>
-						</ul>
-						</p>
-					</div>
-				</div>
-			</section>
-			<section>
-				<div class="content">
-					<div class="inner">
-						<h2>Sr Big Data Engineer</h2>
-						<h2>Wipro Dubai [UAE] Oct 2021 - Dec 2022</h2>
-						<p>
-						<ul>
-							<li>Designed end to end architecture for storing, processing, sharing and visualizing huge
-								volumes of unstructured data in the big data platform for descriptive and predictive
-								analytics use cases in the utilities domain.</li>
-							<li>Built Spark streaming and batch data pipelines in the Cloudera environment integrating
-								various source systems data and storing it on the data lake.</li>
-							<li>Developed a framework of graphs for electricity plant maintenance using Neo4j and Spark
-								GraphX for the business to maintain and analyze its entire electricity network
-								hierarchy.</li>
-							<li>Implemented a machine learning model to predict the meter failure and transformer
-								failures using rule-based and supervised machine learning algorithms.</li>
-						</ul>
-						</p>
-					</div>
-				</div>
-			</section>
-			<section>
-				<div class="content">
-					<div class="inner">
-						<h2>Project Engineer</h2>
-						<h2>Wipro Chennai [India] Jul 2019 - Oct 2021</h2>
-						<p>
-						<ul>
-							<li>Developed Airflow and Oozie jobs for the workflows in the data lake which helped
-								customers to manage and monitor their workflows easily.</li>
-							<li>Worked in CDH (Cloudera Distribution Hadoop) to CDP (Cloudera Data Platform) migration
-								and handled all the streaming pipelines which involved StreamSets, Kafka and Spark jobs.
-							</li>
-							<li>Developed a spark streaming pipeline which processes millions of incoming time series
-								data either from streaming applications like Kafka or files in a directory at speed
-								using Structured Streaming and writing to TimeScaleDB (Postgres).</li>
-						</ul>
-						</p>
-					</div>
-				</div>
-			</section>
-
-		</section>
-
-		<!-- Two -->
-		<section id="two" class="wrapper style1 fade-up">
-					<div class="inner">
-						<h2>Automated Conversion of Static to Dynamic Scheduler via Natural Language</h2>
-						
-						<p>The paper explores the potential application of Large Language Models (LLMs) that will automatically model 
-							constraints and generate code for dynamic scheduling problems given an existing static model. 
-							Static scheduling problems are modelled and coded by optimization experts. These models may be easily 
-							obsoleted as the underlying constraints may need to be fine-tuned in order to reflect changes in the 
-							scheduling rules. Furthermore, it may be necessary to turn a static model into a dynamic one in order to 
-							cope with disturbances in the environment. In this paper, we propose a Retrieval-Augmented Generation (RAG) 
-							based LLM model to automate the process of implementing constraints for Dynamic Scheduling (RAGDyS), without 
-							seeking help from an optimization modeling expert. Our framework aims to minimize technical complexities 
-							related to mathematical modelling and computational workload for end-users, thereby allowing end-users to 
-							quickly obtain a new schedule close to the original schedule with changes reflected by natural language 
-							constraint descriptions.</p>
-							<ul class="actions">
-								<li><a href="https://arxiv.org/abs/2405.06697"
-										class="button">Paper link</a>
-								</li>
-	
-							</ul>
-					</div>
-				
-		</section>
-
-		<!-- Three -->
-		<section id="three" class="wrapper style3 fade-up">
-			<div class="inner">
-				<h2>Projects</h2>
-				<div class="features">
-					<section>
-						<span class="icon solid major fa-code"></span>
-						<h3>Proactive Moderation: Real-Time Toxicity Prediction in Text</h3>
-						<p>Developed a novel real-time toxicity prediction model that analyzes text as it is being
-							written to determine if the user is likely to post harmful content. This represents an
-							advancement over existing methods that can only classify toxicity after the full text is
-							complete. The real-time nature of the model provides opportunities to intervene and guide
-							users towards more positive interactions.</p>
-						<ul class="actions">
-							<li><a href="https://github.com/NOWSHAD76/Proactive-Text-Moderation"
-									class="button">GitHub</a>
-							</li>
-
-						</ul>
-					</section>
-					<section>
-						<span class="icon solid major fa-code"></span>
-						<h3>ConstraintSolverX: Harnessing Large Language Models as Dynamic Planners</h3>
-						<p>This project focuses on developing a cutting-edge multi-agent system powered by Large Language Models (LLMs) 
-							to tackle constraint satisfaction problems (CSPs). This intelligent system possesses the unique ability 
-							to comprehend, encode, execute, and iteratively refine CSPs, ensuring robust problem-solving.</p>
-						<ul class="actions">
-							<li><a href="https://github.com/NOWSHAD76/LLM-CSP-Solver"
-									class="button">GitHub</a>
-							</li>
-
-						</ul>
-					</section>
-					<section>
-						<span class="icon solid major fa-robot"></span>
-						<h3>AI Interview Coach</h3>
-						<p>Contributed to an Omdena project creating an AI-powered chatbot that conducts initial
-							screening interviews and provides feedback. The Interview Coach chatbot asks common
-							questions then analyzes responses to supply candidates with coaching for improvement before
-							critical later-stage discussions. This innovation streamlines early recruitment screening
-							while equipping candidates with tools to strengthen interview skills.
-						</p>
-
-						<ul class="actions">
-							<li><a href="https://dagshub.com/Omdena/HyderabadIndiaChapter_ChatbotInterviewPreparation/src/main/application"
-									class="button">GitHub</a>
-							</li>
-
-						</ul>
-
-					</section>
-					<section>
-						<span class="icon solid major fa-qrcode"></span>
-						<h3>Beyond Popularity: Image-Driven Game Recommendations</h3>
-						<p>Designed a game recommendation system that utilizes image similarity techniques to analyze
-							gameplay images and match visual styles to user preferences. This enables more accurate
-							recommendations compared to methods that rely solely on game popularity and reviews. The
-							system uniquely incorporates image data along with other metadata to recommend new games
-							based on both visual and gameplay aspects that users enjoy.</p>
-					</section>
-					<section>
-						<span class="icon solid major fa-cog"></span>
-						<h3>Towards Smarter Financial Decisions: Transcript Analytics with NLP</h3>
-						<p>Developed a natural language processing system to extract actionable insights from lengthy
-							financial transcripts. The system utilizes topic modeling and sentiment analysis to
-							automatically identify key topics discussed and the sentiment surrounding them. It also
-							summarizes transcripts to enable rapid review by financial analysts. This saves significant
-							time versus manual transcript analysis and provides a competitive advantage by identifying
-							salient topics early.</p>
-					</section>
-					<section>
-						<span class="icon solid major fa-desktop"></span>
-						<h3>Boosting Productivity and Performance: Scalable ML with SageMaker Pipelines</h3>
-						<p>Developed an end-to-end machine learning pipeline on AWS SageMaker to enable efficient
-							iterations from data preprocessing to model deployment. Implemented automated data
-							preprocessing and hyperparameter tuning jobs to optimize model training with minimal manual
-							effort. Built capabilities for auto-scaling model inferences to handle production workloads
-							with dynamic demand.</p>
-					</section>
-				</div>
-				<!-- <ul class="actions">
-					<li><a href="generic.html" class="button">Learn more</a></li>
-				</ul> -->
-			</div>
-		</section>
-
-		<!-- Four -->
-		<section id="four" class="wrapper style2 fullscreen spotlights">
-			<section>
-				<!-- <a href="#" class="image"><img src="images/SMU_image.png" alt="" data-position="center center" style="width: auto;height: auto;" /></a> -->
-				<div class="content">
-					<div class="inner">
-						<h2>Singapore Management University (SMU), Singapore</h2>
-						<h2>Maters of IT in Business Jan 2023 - Apr 2024</h2>
-						<h3>GPA - 3.74 </h3>
-						<p>Courses: Applied Machine Learning, Algorithm Design and Analysis, Text Analytics, Recommender
-							Systems,Digital Transformation,BlockChain, Query Processing and Optimization, Machine
-							Learning Engineering (MLOps), AI Planning and Decision Making.</p>
-					</div>
-				</div>
-			</section>
-			<section>
-				<!-- <a href="#" class="image"><img src="images/NITJ.png" alt="" data-position="center center" style="width: auto;height: auto;" /></a> -->
-				<div class="content">
-					<div class="inner">
-						<h2>Dr B R Ambedkar National Institute of Technology Jalandhar (NIT Jalandhar), India</h2>
-						<h2>Bachelor of Technology Electronics and Communication Engineering 2015 - 2019</h2>
-						<h3>CGPA - 7.68 </h3>
-						<p>Courses: VLSI Circuit Design, Digital Signal Processing, Electronics Devices and
-							Circuits,Analysis and Synthesis of Networks, Digital Electronics, Wireless Sensor Networks,
-							Biomedical Signal Processing, Microwave Engineering</p>
-					</div>
-				</div>
-			</section>
-		</section>
-
-		<!-- Five -->
-		<section id="five" class="wrapper style1 fade-up">
-			<div class="inner">
-				<h2>Get in touch</h2>
-
-				<div class="split style1">
-					<!-- <section>
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="name">Name</label>
-												<input type="text" name="name" id="name" />
-											</div>
-											<div class="field half">
-												<label for="email">Email</label>
-												<input type="text" name="email" id="email" />
-											</div>
-											<div class="field">
-												<label for="message">Message</label>
-												<textarea name="message" id="message" rows="5"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><a href="" class="button submit">Send Message</a></li>
-										</ul>
-									</form>
-								</section> -->
-					<section>
-						<ul class="contact">
-							<li>
-								<h3>Email</h3>
-								<a href="#">nowshadbalu@gmail.com</a>
-							</li>
-
-						</ul>
-					</section>
-					<section>
-						<li>
-							<h3>LinkedIn</h3>
-							<ul class="icons">
-								<li><a href="https://www.linkedin.com/in/nowshadshaik/"
-										class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-							</ul>
-						</li>
-
-					</section>
-				</div>
-			</div>
-		</section>
-
-	</div>
-
-	<!-- Footer -->
-	<!-- <footer id="footer" class="wrapper style1-alt">
-				<div class="inner">
-					<ul class="menu">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
-				</div>
-			</footer> -->
-
-	<!-- Scripts -->
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/jquery.scrollex.min.js"></script>
-	<script src="assets/js/jquery.scrolly.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
-
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Nowshad Shaik · Singapore</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
-
 </html>
