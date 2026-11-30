@@ -48,6 +48,8 @@ svg { display: block; max-width: 100%; height: auto; }
 .hero h1 { margin-block: .65rem 1rem; }
 .hero-description, .contact-panel p:not(.label) { color: #d9ebe3; font-size: clamp(1rem, 2vw, 1.25rem); max-width: 44ch; }
 .link-row { gap: .7rem 1rem; margin-top: 1.4rem; }
+.hero-links { gap: 0 1.2rem; margin-top: .75rem; }
+.hero-links a { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.75rem; color: var(--mint); font-size: .95rem; font-weight: 650; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 2.85rem; padding: .55rem 1rem; border: 1px solid transparent; border-radius: .55rem; color: var(--night); background: var(--mint); text-decoration: none; font-weight: 700; }
 .button:hover { background: #d7fced; }
 .button:focus-visible { outline-color: #fff; }
@@ -67,6 +69,8 @@ svg { display: block; max-width: 100%; height: auto; }
 .card p:not(.label), .role li, .role-meta { color: var(--muted); }
 .card p + p:not(.label) { margin-top: .55rem; }
 .featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); padding: 0; }
+.work-wide { grid-column: 1 / -1; }
+.work-wide p { max-width: 78ch; }
 .featured-copy { padding: clamp(1.25rem, 4vw, 2.75rem); }
 .featured h3 { font-size: clamp(1.6rem, 3.45vw, 2.65rem); }
 .metric { margin: 1.35rem 0 0; padding-top: 1rem; border-top: 1px solid var(--rule); }
